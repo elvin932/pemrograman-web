@@ -1,6 +1,14 @@
 /vendor/
-/.env
+/node_modules/
+.env
+.env.backup
+.env.production
 /database/*.sqlite
+/database/*.sqlite-*
 /storage/logs/*.log
+/public/storage
+/public/hot
 /bootstrap/cache/*.php
-/.phpunit.cache
+/storage/framework/views/*.php
+/storage/framework/sessions/*
+/storage/framework/cache/data/*
